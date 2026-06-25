@@ -9,7 +9,7 @@
 
 ---
 
-## 2. Bloque `INSTALLED_APPS` y explicación
+  Bloque `INSTALLED_APPS` y explicación
 
 A continuación se detalla el bloque estándar de aplicaciones preinstaladas y la función que cumple cada una de ellas en el ecosistema de Django:
 
@@ -34,3 +34,15 @@ INSTALLED_APPS = [
 * **`django.contrib.messages`** Es el framework de mensajería de Django. Permite almacenar mensajes temporales (notificaciones) en una cookie o sesión y mostrárselos al usuario en la siguiente página que cargue (por ejemplo, mensajes de éxito como "Registro guardado correctamente" o alertas de error).
 
 * **`django.contrib.staticfiles`** Es la herramienta encargada de gestionar y recolectar los archivos estáticos del proyecto, tales como archivos CSS, JavaScript e imágenes de diseño. Facilita su organización tanto en el entorno de desarrollo como en el despliegue a producción.
+
+## 2. Interacción con modelos preinstalados
+
+    .Desde el shell de Django (python manage.py shell),    importa y explora algunos modelos de las
+    aplicaciones preinstaladas:
+
+    Crea un usuario con User.objects.create_user()
+    • Asigna el usuario a un grupo
+    • Consulta las sesiones activas con Session.objects.all()!
+
+    ![alt text](img.png)
+
