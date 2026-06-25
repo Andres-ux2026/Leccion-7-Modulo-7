@@ -30,6 +30,7 @@ ALLOWED_HOSTS = []
 CSRF_TRUSTED_ORIGINS = [
     'https://localhost:8000',
     'https://tu-url-de-codespaces.github.dev'
+    'https://musical-broccoli-7vq56vx9pqjqfxpw6.github.dev/'
 ]
 
 # Application definition

@@ -44,5 +44,35 @@ INSTALLED_APPS = [
     • Asigna el usuario a un grupo
     • Consulta las sesiones activas con Session.objects.all()!
 
-    ![alt text](img.png)
 
+    ![alt text](img.png)
+    ![Internet](https://picsum.photos/200)
+
+
+## 3. Acceso desde el Admin
+
+
+  ![alt text](<img 2.png>)
+
+
+# 4. Reflexión final
+
+### ¿Cuál de estas aplicaciones crees que es más importante para el desarrollo de una aplicación real y por qué?
+
+Aunque todas son piezas interconectadas, **`django.contrib.auth`** (junto con `django.contrib.sessions`) es probablemente la más crucial para una aplicación del mundo real.
+
+* **¿Por qué?** Prácticamente cualquier aplicación web moderna requiere distinguir entre usuarios, proteger la información y gestionar permisos (quién puede ver, editar o borrar qué). Desarrollar un sistema de autenticación desde cero que sea verdaderamente seguro (con cifrado de contraseñas, protección contra ataques de fuerza bruta y gestión de sesiones) es sumamente complejo y propenso a fallos de seguridad. Que Django lo resuelva de forma nativa y robusta ahorra cientos de horas de trabajo y previene vulnerabilidades críticas.
+
+---
+
+### ¿Qué te llamó la atención al explorar el sistema de administración de Django?
+
+Lo que más suele llamar la atención del administrador de Django (`django.contrib.admin`) es **lo rápido que se pasa de tener solo código a tener una interfaz web completamente funcional**.
+
+Es sorprendente que con solo registrar un modelo de base de datos en el archivo `admin.py` (literalmente una línea de código), Django construya automáticamente un panel de control profesional con:
+
+* **Formularios dinámicos:** Permite crear, leer, actualizar y borrar (CRUD) registros con validaciones automáticas.
+* **Buscadores y filtros:** Facilita la navegación y gestión de grandes volúmenes de datos de manera intuitiva.
+* **Sistema de bitácora (historial):** Registra detalladamente qué usuario hizo qué cambio y en qué momento preciso.
+
+Para proyectos reales, esto significa que el equipo de desarrollo puede entregarle un panel de gestión de contenidos al cliente o al equipo de operaciones desde el primer día, sin haber invertido tiempo extra en diseñar vistas o formularios personalizados para el backend.
